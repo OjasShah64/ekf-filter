@@ -1,0 +1,4 @@
+Invoking command in '/home/oshah7/ros2_ws/build/ekf_state_estimator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/oshah7/ros2_ws/build/ekf_state_estimator -- -j20 -l20
+Invoked command in '/home/oshah7/ros2_ws/build/ekf_state_estimator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/oshah7/ros2_ws/build/ekf_state_estimator -- -j20 -l20
+Invoking command in '/home/oshah7/ros2_ws/build/ekf_state_estimator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/oshah7/ros2_ws/build/ekf_state_estimator
+Invoked command in '/home/oshah7/ros2_ws/build/ekf_state_estimator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/oshah7/ros2_ws/build/ekf_state_estimator

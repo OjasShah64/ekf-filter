@@ -1,0 +1,4 @@
+source;share/ekf_state_estimator/local_setup.bash
+source;share/ekf_state_estimator/local_setup.dsv
+source;share/ekf_state_estimator/local_setup.sh
+source;share/ekf_state_estimator/local_setup.zsh

@@ -1,0 +1,26 @@
+[0.018s] Invoking command in '/home/oshah7/ros2_ws/build/ekf_state_estimator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/oshah7/ros2_ws/build/ekf_state_estimator -- -j20 -l20
+[0.137s] [35m[1mConsolidate compiler generated dependencies of target ekf_state_estimator_node[0m
+[0.162s] [ 50%] [32mBuilding CXX object CMakeFiles/ekf_state_estimator_node.dir/src/ekf_state_estimator_node.cpp.o[0m
+[4.865s] [100%] [32m[1mLinking CXX executable ekf_state_estimator_node[0m
+[5.659s] [100%] Built target ekf_state_estimator_node
+[5.670s] Invoked command in '/home/oshah7/ros2_ws/build/ekf_state_estimator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/oshah7/ros2_ws/build/ekf_state_estimator -- -j20 -l20
+[5.682s] Invoking command in '/home/oshah7/ros2_ws/build/ekf_state_estimator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/oshah7/ros2_ws/build/ekf_state_estimator
+[5.688s] -- Install configuration: ""
+[5.690s] -- Installing: /home/oshah7/ros2_ws/install/ekf_state_estimator/lib/ekf_state_estimator/ekf_state_estimator_node
+[5.692s] -- Set runtime path of "/home/oshah7/ros2_ws/install/ekf_state_estimator/lib/ekf_state_estimator/ekf_state_estimator_node" to ""
+[5.692s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/package_run_dependencies/ekf_state_estimator
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/parent_prefix_path/ekf_state_estimator
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/ament_prefix_path.sh
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/ament_prefix_path.dsv
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/path.sh
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/path.dsv
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.bash
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.sh
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.zsh
+[5.693s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.dsv
+[5.693s] -- Installing: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/package.dsv
+[5.694s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/packages/ekf_state_estimator
+[5.694s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/cmake/ekf_state_estimatorConfig.cmake
+[5.694s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/cmake/ekf_state_estimatorConfig-version.cmake
+[5.694s] -- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/package.xml
+[5.696s] Invoked command in '/home/oshah7/ros2_ws/build/ekf_state_estimator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/oshah7/ros2_ws/build/ekf_state_estimator

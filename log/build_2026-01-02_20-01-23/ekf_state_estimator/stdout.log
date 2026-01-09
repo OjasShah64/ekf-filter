@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target ekf_state_estimator_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ekf_state_estimator_node.dir/src/ekf_state_estimator_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable ekf_state_estimator_node[0m
+[100%] Built target ekf_state_estimator_node
+-- Install configuration: ""
+-- Installing: /home/oshah7/ros2_ws/install/ekf_state_estimator/lib/ekf_state_estimator/ekf_state_estimator_node
+-- Set runtime path of "/home/oshah7/ros2_ws/install/ekf_state_estimator/lib/ekf_state_estimator/ekf_state_estimator_node" to ""
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/package_run_dependencies/ekf_state_estimator
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/parent_prefix_path/ekf_state_estimator
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/ament_prefix_path.sh
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/path.sh
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/path.dsv
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.bash
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.sh
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.zsh
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.dsv
+-- Installing: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/package.dsv
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/packages/ekf_state_estimator
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/cmake/ekf_state_estimatorConfig.cmake
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/cmake/ekf_state_estimatorConfig-version.cmake
+-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/package.xml

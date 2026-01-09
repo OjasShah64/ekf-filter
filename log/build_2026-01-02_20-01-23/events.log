@@ -1,0 +1,91 @@
+[0.000000] (-) TimerEvent: {}
+[0.001778] (ekf_state_estimator) JobQueued: {'identifier': 'ekf_state_estimator', 'dependencies': OrderedDict()}
+[0.001843] (ekf_state_estimator) JobStarted: {'identifier': 'ekf_state_estimator'}
+[0.016295] (ekf_state_estimator) JobProgress: {'identifier': 'ekf_state_estimator', 'progress': 'cmake'}
+[0.017766] (ekf_state_estimator) JobProgress: {'identifier': 'ekf_state_estimator', 'progress': 'build'}
+[0.018488] (ekf_state_estimator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/oshah7/ros2_ws/build/ekf_state_estimator', '--', '-j20', '-l20'], 'cwd': '/home/oshah7/ros2_ws/build/ekf_state_estimator', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'oshah7'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/oshah7'), ('OLDPWD', '/home/oshah7/ros2_ws/src/ekf_state_estimator/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/oshah7/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'oshah7'), ('NAME', 'Vallabh'), ('WSL_INTEROP', '/run/WSL/333_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/odsgr/AppData/Local/nvm:/mnt/c/nvm4w/nodejs:/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.6.7-hotspot:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/GitHub CLI/:/mnt/c/Users/odsgr/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/odsgr/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/odsgr/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/odsgr/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/odsgr/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble:/home/oshah7/ros2_ws/install/ekf_state_estimator'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/oshah7/ros2_ws/build/ekf_state_estimator'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/oshah7/ros2_ws/install/ekf_state_estimator:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.099685] (-) TimerEvent: {}
+[0.139161] (ekf_state_estimator) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ekf_state_estimator_node\x1b[0m\n'}
+[0.163582] (ekf_state_estimator) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ekf_state_estimator_node.dir/src/ekf_state_estimator_node.cpp.o\x1b[0m\n'}
+[0.199857] (-) TimerEvent: {}
+[0.300243] (-) TimerEvent: {}
+[0.400605] (-) TimerEvent: {}
+[0.500990] (-) TimerEvent: {}
+[0.601377] (-) TimerEvent: {}
+[0.701777] (-) TimerEvent: {}
+[0.802175] (-) TimerEvent: {}
+[0.902569] (-) TimerEvent: {}
+[1.002993] (-) TimerEvent: {}
+[1.103398] (-) TimerEvent: {}
+[1.203790] (-) TimerEvent: {}
+[1.304215] (-) TimerEvent: {}
+[1.404689] (-) TimerEvent: {}
+[1.505163] (-) TimerEvent: {}
+[1.605586] (-) TimerEvent: {}
+[1.706045] (-) TimerEvent: {}
+[1.806437] (-) TimerEvent: {}
+[1.906875] (-) TimerEvent: {}
+[2.007356] (-) TimerEvent: {}
+[2.107710] (-) TimerEvent: {}
+[2.208163] (-) TimerEvent: {}
+[2.308578] (-) TimerEvent: {}
+[2.409075] (-) TimerEvent: {}
+[2.509497] (-) TimerEvent: {}
+[2.609920] (-) TimerEvent: {}
+[2.710346] (-) TimerEvent: {}
+[2.810794] (-) TimerEvent: {}
+[2.911133] (-) TimerEvent: {}
+[3.011555] (-) TimerEvent: {}
+[3.112000] (-) TimerEvent: {}
+[3.212408] (-) TimerEvent: {}
+[3.312876] (-) TimerEvent: {}
+[3.413311] (-) TimerEvent: {}
+[3.513757] (-) TimerEvent: {}
+[3.614234] (-) TimerEvent: {}
+[3.714647] (-) TimerEvent: {}
+[3.815081] (-) TimerEvent: {}
+[3.915441] (-) TimerEvent: {}
+[4.015906] (-) TimerEvent: {}
+[4.116363] (-) TimerEvent: {}
+[4.216740] (-) TimerEvent: {}
+[4.317118] (-) TimerEvent: {}
+[4.417520] (-) TimerEvent: {}
+[4.517918] (-) TimerEvent: {}
+[4.618311] (-) TimerEvent: {}
+[4.718743] (-) TimerEvent: {}
+[4.819130] (-) TimerEvent: {}
+[4.866868] (ekf_state_estimator) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ekf_state_estimator_node\x1b[0m\n'}
+[4.919364] (-) TimerEvent: {}
+[5.019813] (-) TimerEvent: {}
+[5.120213] (-) TimerEvent: {}
+[5.220633] (-) TimerEvent: {}
+[5.321094] (-) TimerEvent: {}
+[5.421635] (-) TimerEvent: {}
+[5.522060] (-) TimerEvent: {}
+[5.622538] (-) TimerEvent: {}
+[5.660777] (ekf_state_estimator) StdoutLine: {'line': b'[100%] Built target ekf_state_estimator_node\n'}
+[5.672020] (ekf_state_estimator) CommandEnded: {'returncode': 0}
+[5.673544] (ekf_state_estimator) JobProgress: {'identifier': 'ekf_state_estimator', 'progress': 'install'}
+[5.683158] (ekf_state_estimator) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/oshah7/ros2_ws/build/ekf_state_estimator'], 'cwd': '/home/oshah7/ros2_ws/build/ekf_state_estimator', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'oshah7'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/oshah7'), ('OLDPWD', '/home/oshah7/ros2_ws/src/ekf_state_estimator/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/oshah7/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'oshah7'), ('NAME', 'Vallabh'), ('WSL_INTEROP', '/run/WSL/333_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/CMake/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/odsgr/AppData/Local/nvm:/mnt/c/nvm4w/nodejs:/mnt/c/Program Files/Eclipse Adoptium/jdk-21.0.6.7-hotspot:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/GitHub CLI/:/mnt/c/Users/odsgr/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/odsgr/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/odsgr/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/odsgr/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/odsgr/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble:/home/oshah7/ros2_ws/install/ekf_state_estimator'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/oshah7/ros2_ws/build/ekf_state_estimator'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/oshah7/ros2_ws/install/ekf_state_estimator:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[5.690185] (ekf_state_estimator) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.692111] (ekf_state_estimator) StdoutLine: {'line': b'-- Installing: /home/oshah7/ros2_ws/install/ekf_state_estimator/lib/ekf_state_estimator/ekf_state_estimator_node\n'}
+[5.693867] (ekf_state_estimator) StdoutLine: {'line': b'-- Set runtime path of "/home/oshah7/ros2_ws/install/ekf_state_estimator/lib/ekf_state_estimator/ekf_state_estimator_node" to ""\n'}
+[5.694126] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/package_run_dependencies/ekf_state_estimator\n'}
+[5.694386] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/parent_prefix_path/ekf_state_estimator\n'}
+[5.694521] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/ament_prefix_path.sh\n'}
+[5.694650] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/ament_prefix_path.dsv\n'}
+[5.694745] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/path.sh\n'}
+[5.694794] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/environment/path.dsv\n'}
+[5.694829] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.bash\n'}
+[5.694865] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.sh\n'}
+[5.694900] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.zsh\n'}
+[5.694932] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/local_setup.dsv\n'}
+[5.694965] (ekf_state_estimator) StdoutLine: {'line': b'-- Installing: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/package.dsv\n'}
+[5.695600] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ament_index/resource_index/packages/ekf_state_estimator\n'}
+[5.695822] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/cmake/ekf_state_estimatorConfig.cmake\n'}
+[5.695913] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/cmake/ekf_state_estimatorConfig-version.cmake\n'}
+[5.696030] (ekf_state_estimator) StdoutLine: {'line': b'-- Up-to-date: /home/oshah7/ros2_ws/install/ekf_state_estimator/share/ekf_state_estimator/package.xml\n'}
+[5.698203] (ekf_state_estimator) CommandEnded: {'returncode': 0}
+[5.722781] (-) TimerEvent: {}
+[5.725025] (ekf_state_estimator) JobEnded: {'identifier': 'ekf_state_estimator', 'rc': 0}
+[5.726345] (-) EventReactorShutdown: {}
